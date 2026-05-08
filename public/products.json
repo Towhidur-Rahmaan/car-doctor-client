@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "1",
+    "name": "Premium Car Engine Oil Filter",
+    "img": "https://i.ibb.co.com/pv7jsk66/3.png",
+    "price": 45,
+    "rating": 4.8
+  },
+  {
+    "_id": "2",
+    "name": "High Performance Brake Pads",
+    "img": "https://i.ibb.co.com/fdFcCtZX/1.png",
+    "price": 75,
+    "rating": 4.7
+  },
+  {
+    "_id": "3",
+    "name": "Durable Car Suspension Shock",
+    "img": "https://i.ibb.co.com/Dgts2g2Y/2.png",
+    "price": 120,
+    "rating": 4.9
+  },
+  {
+    "_id": "4",
+    "name": "Advanced LED Headlight Set",
+    "img": "https://i.ibb.co.com/FkZqrk34/PRO-20-SB001-AS01-02.webp",
+    "price": 95,
+    "rating": 4.6
+  },
+  {
+    "_id": "5",
+    "name": "Heavy Duty Car Battery",
+    "img": "https://i.ibb.co.com/Lh16cd49/4.png",
+    "price": 150,
+    "rating": 4.8
+  },
+  {
+    "_id": "6",
+    "name": "Luxury Steering Wheel Cover",
+    "img": "https://i.ibb.co.com/DHPd9g7S/7.jpg",
+    "price": 35,
+    "rating": 4.5
+  }
+]
